@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecosdk"
+version = "0.1.0"
+description = "SDK Web3 mínimo en Python para el ecosistema de la casa (BSC): cliente RPC, envoltorio genérico de contratos, ERC20 tipado y generador de envoltorios desde ABI."
+readme = "README.md"
+license = { text = "GPL-3.0-or-later" }
+requires-python = ">=3.9"
+authors = [{ name = "Edson Solorzano" }]
+dependencies = ["web3>=6"]
+
+[tool.setuptools.packages.find]
+include = ["ecosdk*"]
